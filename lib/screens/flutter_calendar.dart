@@ -183,14 +183,14 @@ class _FlutterCalendarState extends State<FlutterCalendar> {
                       children: <Widget>[
                         Container(
                           color: Colors.blue,
-                          child: FlatButton(
+                          child: TextButton(
                             onPressed: _showAddDailyDialog,
                             child: Text('daily'),
                           ),
                         ),
                         Container(
                           color: Colors.yellow,
-                          child: FlatButton(
+                          child: TextButton(
                             onPressed: _notificationManager
                                 .showWeeklyAtDayAndTime,
                             child: Text('weekly'),
@@ -198,21 +198,21 @@ class _FlutterCalendarState extends State<FlutterCalendar> {
                         ),
                         Container(
                           color: Colors.redAccent,
-                          child: FlatButton(
+                          child: TextButton(
                             onPressed: _notificationManager.repeatNotification,
                             child: Text('repeating'),
                           ),
                         ),
                         Container(
                           color: Colors.lightGreenAccent,
-                          child: FlatButton(
+                          child: TextButton(
                             onPressed: _showAddScheduleDialog,
                             child: Text('Schedule'),
                           ),
                         ),
                         Container(
                           color: Colors.purpleAccent,
-                          child: FlatButton(
+                          child: TextButton(
                             onPressed: () {
                               setState(() {
                                 _events.clear();
@@ -224,7 +224,7 @@ class _FlutterCalendarState extends State<FlutterCalendar> {
                         ),
                         Container(
                           color: Colors.black,
-                          child: FlatButton(
+                          child: TextButton(
                             onPressed: _notificationManager.removeAllReminders,
                             child: Text(
                               'Delete All Reminders',
@@ -292,7 +292,7 @@ class _FlutterCalendarState extends State<FlutterCalendar> {
                 ),
               ),
               actions: <Widget>[
-                FlatButton(
+                TextButton(
                   child: Text("Save"),
                   onPressed: () {
                     if (_notificationIdController.text.isEmpty) return;
@@ -364,7 +364,7 @@ class _FlutterCalendarState extends State<FlutterCalendar> {
                 ),
               ),
               actions: <Widget>[
-                FlatButton(
+                TextButton(
                   child: Text("Save"),
                   onPressed: () {
                     if (_eventController.text.isEmpty) return;
@@ -426,7 +426,7 @@ class _FlutterCalendarState extends State<FlutterCalendar> {
                 ),
               ),
               actions: <Widget>[
-                FlatButton(
+                TextButton(
                   child: Text("Save Event"),
                   onPressed: () {
                     if (_eventController.text.isEmpty) return;
