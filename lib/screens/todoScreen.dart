@@ -11,7 +11,7 @@ class TodoScreen extends StatefulWidget {
 
 class TodoScreenState extends State<TodoScreen>
     with SingleTickerProviderStateMixin {
-  List<Todo> list = new List<Todo>();
+  List<Todo> list = <Todo>[];
   SharedPreferences sharedPreferences;
 
   @override
