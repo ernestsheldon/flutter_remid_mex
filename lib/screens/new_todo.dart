@@ -44,18 +44,20 @@ class _NewTodoViewState extends State<NewTodoView> {
             SizedBox(
               height: 14.0,
             ),
-            RaisedButton(
-              color: Theme.of(context).primaryColor,
+            ElevatedButton(
+              style: ElevatedButton.styleFrom(
+                primary: Theme.of(context).primaryColor,
+                elevation: 3.0,
+                shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.only(
+                        bottomLeft: Radius.circular(10.0),
+                        topRight: Radius.circular(10.0))),
+              ),
               child: Text(
                 'Save',
                 style: TextStyle(
-                    color: Theme.of(context).primaryTextTheme.title.color),
+                    color: Theme.of(context).primaryTextTheme.headline6.color),
               ),
-              elevation: 3.0,
-              shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.only(
-                      bottomLeft: Radius.circular(10.0),
-                      topRight: Radius.circular(10.0))),
               onPressed: () => submit(),
             )
           ],
