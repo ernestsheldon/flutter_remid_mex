@@ -13,13 +13,13 @@ class _InfoPageState extends State<InfoPage> {
         child: ListView(
           children: <Widget>[
             Image.asset(
-              "AppGravyLogo.png",
+              "assets/AppGravyLogo.png",
               width: 100,
               height: 40,
             ),
             SizedBox(height: 55,),
             Image.asset(
-              "me.png",
+              "assets/me.png",
               width: 300,
               height: 100,
             ),
